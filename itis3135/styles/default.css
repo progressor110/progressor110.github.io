@@ -48,6 +48,9 @@ img {
 
 main {
     text-align: center;
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
 }
 
 main img {
@@ -58,15 +61,38 @@ main img {
 }
 
 i{
-    color: rgb(107, 61, 4);
+    
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 ul {
     list-style-type: square;
     text-align: center;
-    
+
 }
 a:hover{
     color: rgb(238, 228, 160);
+}
+
+hr {
+    border: 1px solid green;
+    height:0.001px;
+}
+/* Rule Overrides For Laptops / Small Screens */
+@media screen and ( min-width: 981px ) and ( max-width: 1400px ) {
+    #colorbox {
+        background-color:rgb(198, 198, 33);
+    }
+}
+/* Rule Overrides For Tablet Devices */
+@media screen and ( min-width: 601px ) and ( max-width: 980px )  {
+    #colorbox {
+        background-color:rgb(206, 134, 0);
+    }
+}
+/* Rule Overrides For Mobile Devices */
+@media screen and ( min-width: 370px ) and ( max-width: 600px ) {
+    #colorbox {
+        background-color:rgb(207, 42, 42);
+    }
 }

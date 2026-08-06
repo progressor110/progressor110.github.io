@@ -1,10 +1,39 @@
+<!--Firm site-->
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../styles/firm.css">
+    <!-- <link rel="stylesheet" href="../styles/firm.css"> -->
+     <style>:root {
+    --fire-brick: hsla(2, 62%, 45%, 1);
+    --chocolate-cosmos: hsla(357, 75%, 19%, 1);
+    --flax: hsla(51, 86%, 72%, 1);
+    --hunyadi-yellow: hsla(36, 72%, 56%, 1);
+    --dark-slate-gray: hsla(193, 34%, 30%, 1);
+}
+
+/* https://coolors.co/visualizer/b92f2b-540c0f-f5e379-e09f3e-335c67 */
+p {
+    font-size: 15px;
+    font-family: fantasy;
+    color: var(--fire-brick)
+}
+ul {list-style-type: square;}
+body {
+    margin: 20px;
+    background-color: var(--flax);
+    font-family: fantasy;
+    color: rgb(155, 117, 68);
+}
+
+h1 {
+    color: var(--chocolate-cosmos);
+}
+h2 {
+    color: var(--fire-brick);
+}</style>
     <title>Ezell Enterprises Design Page</title>
 
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
@@ -12,34 +41,35 @@
 
 <body>
     <header>
-        <h1>Welcome to Ezell Enterprises, Co.</h1>
+        <h1>Ezell Enterprises, Co.</h1>
+        <img src="../images/emu-4356450_1280.jpg" alt="Emu Image" width="400">
     </header>
     <main>
-        <p>Your one-stop shop for all your web design needs.</p>
-        <p>Contact us at: </p>
+        <h2>Enterprise Page</h2>
+        
+        <p>Your one-stop shop for all your web design needs. In this company we plan to strive for better quality of daily needs. Needs that include:</p>
+        <ul>
+            <li>Sunglasses</li>
+            <li>Wallets</li>
+            <li>Water Containers</li>
+        </ul>
+        <p>This company helps serve for those who care for how to handle items they take everyday, those who care about seeing the roads better, those who want to protect their wallets, and those who want to stay hydrated.</p>
+        <p>Contact us at: <br>
+            Phone Number: 111-222-3456 <br>
+            Email: 3210@ezellenterprises.com
+        </p>
     </main>
     <footer>
-        <a href="itis3135/" title="ITIS3135 Site"> ITIS3135</a> ~
+        <a href="../" title="ITIS3135 Site"> ITIS3135</a> ~
         <a href="https://github.com/progressor110">GitHub.com</a> ~
         <a href="https://hosting.charlotte.edu/">CLT Site</a> ~
         <a href="https://progressor110.github.io/">GitHub.io</a> ~
         <a href="https://www.linkedin.com/in/marcus-ezell-2b4b98210/">LinkedIn</a>
 
     </footer>
-    <a href="https://validator.w3.org/check?uri=referer" id="validation_link_html">
-        <img style="border:0;width:88px;height:31px"
-            src="https://mytienhoang.github.io/itis3135/z_archives/html_validation.png" alt="Valid HTML!">
-    </a>
 
-    <a href="https://jigsaw.w3.org/css-validator/check/referer" id="validation_link_css">
-        <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss"
-            alt="Valid CSS!">
-    </a>
+    <p>Designed by <a href="ezellenterprises.co/"> Ezell Enterprises, Co.</a> &copy;2025</p>
 
-    <script>
-        document.getElementById("validation_link_html").setAttribute("href", "https://validator.w3.org/check?uri=" + location.href);
-        document.getElementById("validation_link_css").setAttribute("href", "https://jigsaw.w3.org/css-validator/validator?uri=" + location.href);
-    </script>
 </body>
 
 </html>

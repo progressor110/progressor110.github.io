@@ -1,0 +1,175 @@
+<!--Intro Form Page-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/intro_form_styles.css"></link>
+    <style>
+        form {
+            border: 2px solid #008c00;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+            text-wrap-style: auto;
+        }
+
+        fieldset {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #476600;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004d26;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div data-include="components/header.html"></div>
+    </header>
+    <main>
+        <h3>Please submit form below</h3>
+        <form id="formOutput" action="">
+
+            <fieldset>
+                <legend>Full Name:</legend>
+                <label for="firstname">First name:</label><br>
+                <input type="text" id="firstName" name="firstname" placeholder="i.e., John"><br>
+                <label for="middlename">Middle name (or initial) (optional):</label><br>
+                <input type="text" id="middleName" name="middlename" placeholder="i.e., C"><br>
+                <label for="lastname">Last name:</label><br>
+                <input type="text" id="lastName" name="lastname" placeholder="i.e., Doe"><br>
+            </fieldset><br>
+            
+            <fieldset>
+                <legend>Acknowledgement:</legend>
+                <label for ="description">Acknowledgement Statement:</label><br>
+                <textarea id="acknowledgement" name="description" rows="4" cols="50" placeholder="i.e., I acknowledge that..."></textarea><br>
+                <label for="date">Acknowledgement date:</label>
+                <input type="text" id="acknowledgementDate" name="date" placeholder="i.e., 12/12/26"><br>
+            </fieldset><br>
+            
+            <fieldset>
+                <legend>Mascot:</legend>
+                <label for="mascot">Mascot Adjective:</label>
+                <input type="text" id="mascotAdjective" name="mascot" placeholder="i.e., Funny"><br>
+                <label for="mascot">Mascot Animal:</label>
+                <input type="text" id="mascotAnimal" name="mascot" placeholder="i.e., Dog"><br>
+                <label for="mascot">Divider</label>
+                <input type="text" id="mascotDivider" name="mascot" placeholder="i.e., ~, |, etc."><br>
+            </fieldset><br>
+
+            <fieldset>
+                <legend>Image:</legend>
+                <label for="imageURL">Image File:</label>
+                <div class="image-container" id="image-example-container">
+                    <img id="image-example" src="images/Marcus_webpic.png" alt="Developer's Image" style="display:block; margin-top:10px; max-width:200px;"><br>
+                </div>
+                
+                <input type="file" id="imageURL" name="imageFile" accept="images/*"><br>
+                <button id="submit">Update Intro Image</button>
+                <label for="imageCap">Image Caption:</label>
+                <input type="text" id="imageCap" name="imageCap" placeholder="i.e., This is my image"><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Personal Statement:</legend>
+                <textarea id="personalStatement" name="personalStatement" rows="4" cols="50" placeholder="i.e., My name is..."></textarea><br>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Background:</legend>
+                <ul>
+                    <li><label for="professionalBackground">Personal Background:</label><br>
+                <textarea id="professionalBackground" name="professionalBackground" rows="4" cols="50" placeholder="i.e., I was born in..."></textarea><br> </li>
+                    <li><label for="academicBackground">Academic Background:</label><br>
+                <textarea id="academicBackground" name="academicBackground" rows="4" cols="50" placeholder="i.e., I studied at..."></textarea><br> </li>
+                    <li><label for="primaryComputer">Primary Computer:</label><br>
+                <textarea id="primaryComputer" name="primaryComputer" rows="4" cols="50" placeholder="i.e., I use a..."></textarea><br> </li>
+                    <li><label for="hobbiesInterests">Hobbies and Interests:</label><br>
+                <textarea id="hobbiesInterests" name="hobbiesInterests" rows="4" cols="50" placeholder="i.e., I enjoy..."></textarea><br> </li>
+                    <li>
+                        <label for="thingsToRemember">Funny, Interesting Item to Remember Me By:</label><br>
+                        <textarea id="thingsToRemember" name="thingsToRemember" rows="4" cols="50" placeholder="i.e., People remember me for..."></textarea><br>
+                    </li>
+                </ul>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Courses</legend>
+                <label for="coursesTaking">Courses I'm Taking and Why:</label><br>
+                <textarea id="coursesTaking" name="coursesTaking" rows="4" cols="50" placeholder="i.e., I'm taking..."></textarea><br> </li>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Favorite Quote</legend>
+                <ul>
+                    <li><label for="quote">Favorite Quote</label> 
+                    <textarea name="quote" id="quote" placeholder="i.e., I get up and don't let the old man in."></textarea></li>
+                    <li><label for="quote-author">Quote Author</label>
+                        <textarea name="quote-author" id="quote-author" placeholder="i.e., Clint Eastwood"></textarea>
+                    </li>
+                </ul>
+            </fieldset>
+            
+            <button onCLick="">Generate JSON</button>
+            <button onClick="">Generate HTML</button>
+            <br>
+            <br>
+            <button type="submit"onClick="submitData()">Submit</button>
+            <button type="reset">Reset</button>
+            <br><br>
+            <button type="clear" onclick="">Restart Form</button>
+
+        </form>
+
+
+
+        <h2>Introduction</h2>
+        <section>
+            <h3 id="formOutput">Form Output:</h3>
+
+        </section>
+        
+        
+        <script src="./formHandler.js"></script>
+
+        
+    </main>
+
+    <footer>
+        <div data-include="components/footer.html"></div>
+    </footer>
+    <script src="scripts/HTMLInclude.min.js"></script>
+    <script src="../generate_html.js"></script>
+</body>
+</html>

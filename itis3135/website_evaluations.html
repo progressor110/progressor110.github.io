@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Evaluation</title>
+    <style>
+        ul {
+            list-style-type: square;
+            text-align: left;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            color: rgb(34, 56, 34);
+        }
+        h3 {
+            font-family: 'Gill Sans', 'Gill Sans MT', Cambria, 'Trebuchet MS', sans-serif;
+            color: rgb(56, 84, 56);
+        }
+    </style>
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <div data-include="components/header.html"></div>
+    </header>
+
+    <main>
+        <h2>Website Evaluation</h2>
+        <h3><i>Rally Interactive</i></h3>
+        <p>Rally Interactive is a digital agency that specializes in creating
+             engaging and effective online experiences for businesses.</p>
+        <ul>
+            <li>C: The letter's colors are dark enough to read with a white background. 
+                The background shows a long, folded ribbon that change color as you navigate</li>
+            <li>R: Different font sizes for the navigation icons, the company for each icon, the topic, and a small paragraph. All with similar fonts, 
+                 repeated for each letter you navigate to.</li>
+            <li>A: The tags are organized nicely in a way where the most of the information is set on the center of the page.</li>
+            <li>P: The big letter (navigation icon) is set on the left, whereas the company, topic, and summary are grouped vertically on the left.</li>
+        </ul>
+        <p>To sum up, this website follows the CRAP design principles.</p>
+        <br>
+        <h3><i>Yale School of Art</i></h3>
+        <p>The Yale School of Art website showcases the institution's programs,
+             faculty, and student work.</p>
+            
+        <ul>
+            <li>C: The text for both the school credentials and the headings doesn't go well with the sites' background.</li>
+            <li>R: The website does not have a consistent layout and typography throughout,
+                 with unrepetitive headings and subheadings that don't guide the user.</li> 
+            <li>A: The website does not use a nice grid layout, the navigation blocks are too far to the left of the screen and the heading blocks are not organized well .</li>
+            <li>P: The website cluttered with both color and font inconsistencies.</li>
+        </ul>
+        <p>Overall, the Yale School of Art website doesn't apply the CRAP design principles effectively.</p>
+    </main>
+
+    <footer>
+        <div data-include="components/footer.html"></div>
+    </footer>
+
+    <script>
+        document.getElementById("validation_link_html").setAttribute("href", "https://validator.w3.org/check?uri=" + location.href);
+        document.getElementById("validation_link_css").setAttribute("href", "https://jigsaw.w3.org/css-validator/validator?uri=" + location.href);
+    </script>
+
+    <script src="scripts/HTMLInclude.min.js"></script>
+
+</body>
+
+</html>
